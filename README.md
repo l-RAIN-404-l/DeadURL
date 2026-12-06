@@ -1,13 +1,13 @@
 First project i made for fun lol :D
 
-# 🔥DeadURL
+# DeadURL
 
 A super-efficient, async URL scanner that checks thousands of URLs from a file (.csv/.txt) for dead links (404s)
 This program can be used to clean a large list of URLs from broken ones.
 
 ---
 
-## ⚡ Features
+##  Features
 
 - **Async scanning** with concurrency limit (default 15) for fast performance  
 - **Domain filtering** — scan all URLs or can target specific domains only from the file 
@@ -24,7 +24,7 @@ This program can be used to clean a large list of URLs from broken ones.
 
 ---
 
-## ⚠️ Important Windows Users Notice
+##  Important Windows Users Notice
 
 **SKIP THIS STEP IF : you do not want to clean your file from dead urls and only want a scan and a Scan report generated**
 
@@ -39,13 +39,13 @@ You may re-enable this after the scan is completed
 
 ---
 
-## 🚀 How to Use
+##  How to Use
 
 1. Clone or download this repo  
 2. Run `pip install -r requirements.txt` 
    OR  `py -m pip install -r requirements.txt` 
    OR  `python -m pip install -r requirements.txt` to install dependencies 
-3.⚠️run `playwright install` or `py -m playwright install`⚠️ 
+3.run `playwright install` or `py -m playwright install` 
 4. Start the scanner :
 
     ```bash
@@ -66,7 +66,7 @@ You may re-enable this after the scan is completed
 
 ---
 
-## 💻 Code Overview & Customization
+##  Code Overview & Customization
 
 - **Concurrency limit** can be adjusted by changing `CONCURRENT_LIMIT` at the top of the script for faster/slower scanning depending on your hardware/network  
 - The **User-Agent and headers** are set in `STEALTH_HEADERS` — you can update to mimic different browsers or add custom headers if needed  
@@ -76,7 +76,7 @@ You may re-enable this after the scan is completed
 
 ---
 
-## 📁 File Format
+##  File Format
 
 - The file should contain URLs, ideally with a column named `API_Name` (optional)  
 - URLs can start with `http://`, `https://`, or `www.`  
@@ -84,7 +84,7 @@ You may re-enable this after the scan is completed
 
 ---
 
-## 🛠️ Requirements
+##  Requirements
 
 - Python 3.7+  
 - Playwright  
@@ -94,13 +94,13 @@ You may re-enable this after the scan is completed
 
 ---
 
-## 📜 License
+##  License
 MIT-License
 
 
 ---
 
-## 🤝 Contributions
+##  Contributions
 
 Pull requests and issues are welcome! 
 
